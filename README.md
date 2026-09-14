@@ -4,7 +4,7 @@ Automated detection of solar panels on building rooftops using free satellite im
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-Shamroukh, Mohamed; Reeves, Andrew; Kerr, Daniel (2026). AI-Powered Geospatial Analysis for Community Renewable Energy Deployment. Loughborough University. Report. https://doi.org/10.17028/rd.lboro.31768621.v1
+
 ## Features
 
 - ✅ **Free satellite imagery** (Google/ESRI tiles - no API key needed)
@@ -13,6 +13,7 @@ Shamroukh, Mohamed; Reeves, Andrew; Kerr, Daniel (2026). AI-Powered Geospatial A
 - ✅ **Fast reruns** (saves imagery locally)
 - ✅ **Multiple outputs** (GeoJSON, CSV, maps)
 
+Shamroukh, Mohamed; Reeves, Andrew; Kerr, Daniel (2026). AI-Powered Geospatial Analysis for Community Renewable Energy Deployment. Loughborough University. Report. https://doi.org/10.17028/rd.lboro.31768621.v1
 ## Quick Start
 
 ### 1. Installation
