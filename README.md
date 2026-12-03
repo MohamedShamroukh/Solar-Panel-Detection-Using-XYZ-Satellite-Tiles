@@ -5,7 +5,7 @@ Automated detection of solar panels on building rooftops using free satellite im
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 
-## Features
+## Features:
 
 - ✅ **Free satellite imagery** (Google/ESRI tiles - no API key needed)
 - ✅ **Pre-trained AI model** from [GeoAI](https://github.com/opengeos/geoai)
